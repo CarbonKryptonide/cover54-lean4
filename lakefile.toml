@@ -1,0 +1,68 @@
+name = "cover54"
+version = "0.1.0"
+defaultTargets = ["Cover54"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "CoveringDesigns"
+
+[[lean_lib]]
+name = "Cover54Upper"
+
+[[lean_lib]]
+name = "Cover54SaturationLocal"
+
+[[lean_lib]]
+name = "Cover54SaturationBoards"
+
+[[lean_lib]]
+name = "Cover54Saturation"
+
+[[lean_lib]]
+name = "Cover54Rank"
+
+[[lean_lib]]
+name = "Cover54Low"
+
+[[lean_lib]]
+name = "Cover54Gram"
+
+[[lean_lib]]
+name = "Cover54Corank2"
+
+[[lean_lib]]
+name = "Cover54Corank3"
+
+[[lean_lib]]
+name = "Cover54Corank4"
+
+[[lean_lib]]
+name = "Cover54Covariance"
+
+[[lean_lib]]
+name = "Cover54Corank5NonTight"
+
+[[lean_lib]]
+name = "Cover54Corank5TightSetup"
+
+[[lean_lib]]
+name = "Cover54Corank5TightM0"
+
+[[lean_lib]]
+name = "Cover54Corank5"
+
+[[lean_lib]]
+name = "Cover54Corank6Data"
+
+[[lean_lib]]
+name = "Cover54Corank6Classify"
+
+[[lean_lib]]
+name = "Cover54Corank6"
+
+[[lean_lib]]
+name = "Cover54"

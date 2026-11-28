@@ -1,0 +1,2 @@
+'cover_54_28_3_le_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cover_54_28_3_gt_13' depends on axioms: [propext, Classical.choice, Quot.sound]

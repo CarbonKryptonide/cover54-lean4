@@ -1,6 +1,8 @@
 # The covering number C(54, 28, 3)
 
 [![Verification](https://github.com/CarbonKryptonide/cover54-lean4/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CarbonKryptonide/cover54-lean4/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/github/1476065859.svg)](https://doi.org/10.5281/zenodo.24638093)
+
 
 ```math
 C(54,28,3)=14.
